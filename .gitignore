@@ -6,8 +6,11 @@ jspm_packages/
 dist/
 build/
 out/
+_site/
 .next/
 coverage/
+bun.lock
+bun.lockb
 
 # Environment variables
 .env
