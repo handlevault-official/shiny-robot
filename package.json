@@ -1,0 +1,17 @@
+{
+  "name": "edudial-no-5",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HandleVault No. 5 double-wheel pacing dial for Education & Teaching",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
