@@ -11,7 +11,10 @@ const HOST = '0.0.0.0';
 
 app.use(express.static(__dirname));
 
-app.get('*', (_req, res) => {
+app.use((req, res, next) => {
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
+    return next();
+  }
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 
